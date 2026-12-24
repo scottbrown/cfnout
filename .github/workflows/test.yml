@@ -13,7 +13,7 @@ jobs:
         with:
           go-version-file: go.mod
       - name: Install Task
-        uses: arduino/setup-task@v1.0.3
+        uses: arduino/setup-task@v3.0.0
       - name: run unit tests
         run: task test
       - name: build a local artifact
