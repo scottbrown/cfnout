@@ -79,6 +79,9 @@ func stack() (cfntypes.Stack, error) {
 		config.WithSharedConfigProfile(env.AWSProfile),
 		config.WithRegion(env.AWSRegion),
 	)
+	if err != nil {
+		return cfntypes.Stack{}, err
+	}
 
 	client := cloudformation.NewFromConfig(config)
 
